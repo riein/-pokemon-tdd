@@ -56,8 +56,7 @@ public class Combate {
 
 		int danio = calcularDanio(habilidad, pokemonDefensor);
 
-		pokemonDefensor.recibirDanio(danio + pokemonDefensor.getDefensa());
-
+		pokemonDefensor.recibirDanio(danio);
 		if (!defensor.tienePokemonDisponibles()) {
 			ganador = atacante;
 		}
